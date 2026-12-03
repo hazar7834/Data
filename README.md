@@ -16,12 +16,3 @@
   <li><a href="data_delete.sql">Veri sil</a></li>
   <li><a href="data_select.sql">Veri sorgula</a></li>
 </ul>
-
-# C# Examples
-<ul>
-  <li><a href="cs_database_connect.cs">Database connect</a></li>
-  <li><a href="cs_data_select.cs">Data list</a></li>
-  <li><a href="cs_data_insert.cs">Data insert</a></li>
-  <li><a href="cs_data_update.cs">Data update</a></li>
-  <li><a href="cs_data_delete.cs">Data delete</a></li>
-</ul>
